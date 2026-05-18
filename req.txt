@@ -1,0 +1,8 @@
+torch
+streamlit 
+opencv-python
+ultralytics
+pillow
+torchvision
+torch
+google.generativeai
